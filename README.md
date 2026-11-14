@@ -6,6 +6,12 @@
 
 <br>
 
+<p align="center">
+  <img alt="Payments history" src="assets/payments.png" width="100%">
+</p>
+
+<br>
+
 I build the systems that keep games fair: server-authoritative anti-cheat, hit validation, and the infrastructure underneath. I care about things being correct under load and hard to abuse. Part of **xnprotect**.
 
 <br>
