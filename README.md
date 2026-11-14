@@ -18,6 +18,16 @@ I build the systems that keep games fair: server-authoritative anti-cheat, hit v
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=all&perline=16&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=all&perline=16&theme=light">
+    <img alt="languages and tools" src="https://skillicons.dev/icons?i=all&perline=16&theme=dark" width="100%">
+  </picture>
+</p>
+
+<br>
+
 **Stack** &nbsp; `Luau` `Python` `TypeScript` `Node.js` `Bash` `PowerShell` &nbsp;·&nbsp; `Linux` `nginx` `Cloudflare` &nbsp;·&nbsp; `Blender` `Godot`
 
 **Principles** &nbsp; Trust the server, verify the client. &nbsp;Log before you ban. &nbsp;Ship small, measure everything.
